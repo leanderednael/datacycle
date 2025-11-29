@@ -1,0 +1,10 @@
+body {
+    background-color: #f9f5ff;
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
